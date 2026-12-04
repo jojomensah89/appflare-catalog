@@ -36,7 +36,7 @@
   ],
   "maintainers": ["MendyLanda"],
   // Upstream has no tags or releases, so the entry follows the default branch by commit.
-  "source": { "ref": "main", "sha": "b4f706a108ca184a5d8f126e272c30ae8d39d807" },
+  "source": { "ref": "main", "sha": "6172879f4741b29c233bc06e77739cc91ac27fcf" },
   "install": {
     "packageManager": "pnpm",
     "wranglerConfig": "packages/router/wrangler.jsonc",
