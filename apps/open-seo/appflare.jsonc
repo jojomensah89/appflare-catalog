@@ -34,7 +34,7 @@
     { "name": "Every App", "url": "https://everyapp.dev", "github": "every-app" }
   ],
   "maintainers": ["MendyLanda"],
-  "source": { "ref": "v0.1.14", "sha": "8713d7535f82bf7355313b351004b049d6c9e43c" },
+  "source": { "ref": "v0.1.34", "sha": "67c22388ece0ed8a7cdc0ea99120875263459a53" },
   "install": {
     "packageManager": "pnpm",
     "wranglerConfig": "wrangler.jsonc",
